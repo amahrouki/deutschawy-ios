@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/ios": "^7.0.0"
+  },
+  "description": "Deutschawy - German Shadowing iOS app (Capacitor)",
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  },
+  "name": "deutschawy-ios",
+  "private": true,
+  "scripts": {
+    "sync": "cap sync ios"
+  },
+  "version": "1.1.0"
+}
